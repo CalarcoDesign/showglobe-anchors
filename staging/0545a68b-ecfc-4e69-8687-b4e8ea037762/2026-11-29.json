@@ -1,0 +1,27 @@
+{
+  "spec": "showglobe-anchor/1",
+  "environment": "staging",
+  "log_id": "0545a68b-ecfc-4e69-8687-b4e8ea037762",
+  "day": "2026-11-29",
+  "watermark": 69,
+  "leaf_count": 69,
+  "root": "e0102e26512c5b5199f9c12730efb763c84981e9d1103a30707287af9bd44150",
+  "computed_at": "2026-11-29T00:00:30.410000Z",
+  "public_key": "1f566b76824d67da6be5c79eabd267bfdc922593f7503f41d901f279e52d91b2",
+  "key_id": "ed25519:f0812eec2d37eda1",
+  "signature": "b230223d7e5fe5d9245255b370acfd901622aaa86490261bcd8b955c0c9eb854b2b6f7aeceb60e6edf498a7c143e19ef788cbf8185d34deebfa58738a2afe500",
+  "stamp_digest": "5fbc9ceee7a384452518cf95a7af6239d88ead28a5f48126c876f1b2f8c6936e",
+  "timestamp": {
+    "status": "pending",
+    "late": false,
+    "ots_base64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIX7yc7uejhEUlGM+Vp69iOdiOrSil9IEmyHbxsvjGk27wEPK2CCUJX6GdG+auXMeSPFgI//AQDvFi2S9vvy63LOMYHhXS/gjxIFOTp6rACYY3gLF+MOcQhHdo6T15G0xxFHUqmtoQl3AiCPAg/IrSTQ/iS2LkoYaX9z0rXfkCamUAdlSvpLcJ+lovxvgI8QRrDI1U8AhzNS4Cg2bv7gCD3+MNLvkMjiMiaHR0cHM6Ly9idGMuY2FsZW5kYXIuY2F0YWxsYXh5LmNvbf/wEDj8cCMvDumH4Wfwr9mHyukI8CApp0AOGCtqbiecQuSA3YGokkzyVNDDtuOEP5fcXTjvzQjxIOcGH6MzUlFgXkVJdxLP9TAL9aCAv82AYBAA/6IXQ08ACPEgBlT61NHZBNFn9DRyQYVU7+F2TSN5dnRk8YJ0dwPuivYI8CB+dJt0JQYrgGNT3RbAd5ovcy99siTbtn9cQU8tD32wZwjxBGsMjVPwCNBz1RZt3E/LAIPf4w0u+QyOKShodHRwczovL2Zpbm5leS5jYWxlbmRhci5ldGVybml0eXdhbGwuY29t//AIQB+eIXmvpOcI8SAQdpFE1MjWdM6E8tiI0LkymNyfnjcctJVsnIkFdB5ugAjwEMC9dCApRLKW+srg9yc48wMI8SAkBaCN2Gs1eBLUkLovJ0XQckTN6Udl9v3xc7N86z1jYgjwILtSnNf+fApTPjJhLuZZQJQdiYZRuMeAX2nktfmq3cOrCPEEawyNUfAIYkEGA48vDxoAg9/jDS75DI4uLWh0dHBzOi8vYWxpY2UuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZ/AIUJCHF7uAqisI8BDSYlahH2UQRIJMydTn4F5SCPAgqwJSFZQUnBI2WWrFKoHTYarTaAQH8FOw9tP1y4MH+Z0I8SCLZ2w7i2pvDk3Tn8Dsrii5arxCZwly0hTBZqFt1X+KzAjwIHJ91D0IeXOoIY9NDfjpCxJXkLG7jYvkTKdpZAJvYPEdCPEEawyNUvAIEGLR8CFY/54Ag9/jDS75DI4sK2h0dHBzOi8vYm9iLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmc=",
+    "submitted_at": "2026-11-29T20:38:44.580Z",
+    "calendars": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "refused_calendars": []
+  }
+}
