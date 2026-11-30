@@ -1,0 +1,27 @@
+{
+  "spec": "showglobe-anchor/1",
+  "environment": "staging",
+  "log_id": "0545a68b-ecfc-4e69-8687-b4e8ea037762",
+  "day": "2026-11-30",
+  "watermark": 69,
+  "leaf_count": 69,
+  "root": "e0102e26512c5b5199f9c12730efb763c84981e9d1103a30707287af9bd44150",
+  "computed_at": "2026-11-30T00:00:30.456000Z",
+  "public_key": "1f566b76824d67da6be5c79eabd267bfdc922593f7503f41d901f279e52d91b2",
+  "key_id": "ed25519:f0812eec2d37eda1",
+  "signature": "f3d35190eee79ed40aa7b652306742e6ce31e1c8713eefa0bd4e5259516dbed66a933157db07f57b3b85a73e57eff975107c7d171ad412503c7465714ac81601",
+  "stamp_digest": "bba20e989e2d1b2b70a1158df15c02f9ebceab3efe3f310b833d51ddd0a860de",
+  "timestamp": {
+    "status": "pending",
+    "late": false,
+    "ots_base64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIu6IOmJ4tGytwoRWN8VwC+evOqz7+PzELgz1R3dCoYN7wEDlNLBXUJxvu0fkEIXnmczMI//AQdsZ8W81qXXu+kjz+tAeBiQjxIMCwilAJhIgdY1+/WtV+feb2FcJ8XzEkUfpZFDS389b7CPAgzw0ZXiTZtRIe7ZD/k/ktMe+1aMZAqhjfZDDEpoyTGjQI8SCoSveX8/BnCI4FK4FskazynkXFe2tOs4eC88znuuwuAwjxBGsMwjDwCKmwrjMoMfgjAIPf4w0u+QyOIyJodHRwczovL2J0Yy5jYWxlbmRhci5jYXRhbGxheHkuY29t//AQgTG226EaoK9eShcrbFqQqgjxIFYrYsdaNcp1EEIAMkzMmxz5Ovj7IlLQUqdpspnIZHgiCPEgcugZ2yPCbbgPB6qlGnz4rn/+LIibQvEZQm/xjmCB7ngI8SB2RsJW2GOQzT+TavYnKBm+GnopUed30wVRiQCnnWN4QQjxBGsMwjDwCE14T3S55yzPAIPf4w0u+QyOKShodHRwczovL2Zpbm5leS5jYWxlbmRhci5ldGVybml0eXdhbGwuY29t//AImq1afsQ7FGcI8SAGBsIqlm2ttW5NwHL3fkQzWNDxTZp16Iy+TFte+l8e4AjwIE0wyagpUafPArfFJF9xuxo+dvnWOd1qkOq2oCfc3M+ICPAQ7jn2gPrpPurOVacdGEVqrwjxIPHsP93EJP/WkqNAxytCLZBXMsdUFF+fJnYiAf5/kelTCPAgEKhPOXJP8wdQOmtuWX9KpBI4MCEc5b2obJNgjICgCL8I8CA6zZ3py5HbN49aDswZoPLvTMWXRqojFjmYxT/UhUquFAjxBGsMwi7wCDBcxZKn2mw7AIPf4w0u+QyOLi1odHRwczovL2FsaWNlLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmfwCNaoXDk8R9AtCPAgSQy5yOHARxD6R8oRfQEbEKwLWxL1IQdVcP65LfV/jP4I8CC/ChWTPExNlrHvl/YtVjh8MzTcei96cbgzhTLqEt5ZWgjxIIbg0lOTbie/JJNdWyJ+r+t9y5LnXvIl2TVBzWU7xaJ2CPAQ+K3hpaFyU3+Hb3rUHNeohgjwIG1KDXRT5+hMmReRqu0P7SpuZM8TJG/eB44oKORabB2jCPEgKW3uH6uSaQSN1BXGs/3o8oROH9KejaCdlRd99gHtifsI8SDe1nR3R+lQxUKojJIp4tQXHSRtCo3T0KpJhQgimSyMYQjwIHT8psxWxGYGr3T28bZ4ZKmfqjwyzoYYyyusnujh+1xzCPEEawzCL/AIKM5+tpm6LQwAg9/jDS75DI4sK2h0dHBzOi8vYm9iLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmc=",
+    "submitted_at": "2026-11-30T00:24:16.680Z",
+    "calendars": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "refused_calendars": []
+  }
+}
