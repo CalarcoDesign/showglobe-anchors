@@ -1,7 +1,7 @@
 {
   "spec": "showglobe-anchor/1",
   "environment": "staging",
-  "generated_at": "2026-12-05T01:01:53.924Z",
+  "generated_at": "2026-12-05T20:38:07.758Z",
   "days": [
     {
       "log_id": "0545a68b-ecfc-4e69-8687-b4e8ea037762",
@@ -1219,8 +1219,8 @@
       "leaf_count": 75,
       "root": "cee27cbac4634c6fb69af382f49b6d8cf3ab2c88ac5c8ff84f32cf67681a345d",
       "key_id": "ed25519:f0812eec2d37eda1",
-      "status": "pending",
-      "height": null,
+      "status": "confirmed",
+      "height": 978825,
       "late": false,
       "submitted_at": "2026-12-05T01:01:50.901Z",
       "path": "staging/0545a68b-ecfc-4e69-8687-b4e8ea037762/2026-12-05.json"
