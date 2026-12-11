@@ -12,9 +12,9 @@
   "signature": "fa6b4a03a85ca1fffc2100439a5e627f95faaaf65b20d587cea10a1a172260a34c2a52f690c4e2b70dd1bec2fcf2dbd17fd2024554d192a741bb7eb21a63ac06",
   "stamp_digest": "393f0dc3355779e0d70aace322691c1a3e85cb4f93178c43b9633adc44a28534",
   "timestamp": {
-    "status": "pending",
+    "status": "confirmed",
     "late": false,
-    "ots_base64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIOT8NwzVXeeDXCqzjImkcGj6Fy0+TF4xDuWM63ESihTTwELgOAqEVdTZjx1X/tSWJ/IEI//AISMSGJCsQdrwI8CDRa+UQ3vd6MSzSl1dAz3zms+yQtWn2cVcmZ8PTLl6OlwjxIIXkY/EFUFM/DfW25GOE5rJ23wpnJPNF81p4yY4Om6FgCPAgx47KCfCdAD1iq8kcvtllMuhlHmMytnNujX1w/ZhUJnYI8BDinElCvJRdeFXvZa2iIVvmCPAg2/TyrB7+Wtv3xTVjntlAjf8lU2hEGI6kV3JdCXpz5CAI8SAUP2ooU42+hkgJlTdAXJ63trTI8R4YlXQkObg6vZRyzQjxBGsbkJ/wCLyK4iUfroyXAIPf4w0u+QyOLi1odHRwczovL2FsaWNlLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmf/8BBMjctIS/qAXxdj3BMuR8DoCPEgu22T+g39d0HOTYYtpKD4TZUQzrSWp7Dk8p0NuJELdl0I8SApBAmAATd6igK41qMfT6X7z6bzmfN9w1o1S05/TB16cQjwIBicEMnJWbkYr/txJgm4MWXSRdQUjtCBxKYK2O84CdJvCPEEaxuQoPAIyFJLHaQYgAEAg9/jDS75DI4pKGh0dHBzOi8vZmlubmV5LmNhbGVuZGFyLmV0ZXJuaXR5d2FsbC5jb23wEHe5NsXCoVzl73z3onqkQXMI8SATsvzFABgPIlsWS3oUm1Al2iGeu5hsobis4QW4XN7qkgjxBGsbkKDwCJrYnUhpfXBtAIPf4w0u+QyOIyJodHRwczovL2J0Yy5jYWxlbmRhci5jYXRhbGxheHkuY29t",
+    "ots_base64": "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",
     "submitted_at": "2026-12-11T05:56:49.002Z",
     "calendars": [
       "https://a.pool.opentimestamps.org",
@@ -25,6 +25,20 @@
       {
         "calendar": "https://b.pool.opentimestamps.org",
         "error": "POST https://b.pool.opentimestamps.org/digest: fetch failed"
+      }
+    ],
+    "upgraded_at": "2026-12-11T09:16:19.020Z",
+    "bitcoin": {
+      "height": 979651,
+      "merkle_root": "11d4ca09809f9861624b5e181723a0e8d7ba8f46a949165a09c15c6adcd74cb9",
+      "block_hash": "000000000000000000005be9ced05af5d70bd71cb25cd0b0a7d64033f79f603e",
+      "block_time": 1796970034
+    },
+    "attestations": [
+      {
+        "calendar": "https://alice.btc.calendar.opentimestamps.org",
+        "height": 979651,
+        "merkle_root": "11d4ca09809f9861624b5e181723a0e8d7ba8f46a949165a09c15c6adcd74cb9"
       }
     ]
   }
