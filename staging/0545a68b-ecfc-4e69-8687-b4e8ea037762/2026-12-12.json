@@ -12,9 +12,9 @@
   "signature": "8810520a3fceb7f3c1ae0ba08a90c0895d6fb81dcc0cf85890082628366a1fa827f2040f8b9585368300d0d7e65348c21ae0f568371a0d542dc525e130d10306",
   "stamp_digest": "57cb2354e886e13f9a607caf070de4bf74e03848914b8472a30616f0e022bedb",
   "timestamp": {
-    "status": "pending",
+    "status": "confirmed",
     "late": false,
-    "ots_base64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIV8sjVOiG4T+aYHyvBw3kv3TgOEiRS4RyowYW8OAivtvwEAzSoftMSUymaCThNvr0yWgI//AQE2K6C9Rsn8nU4875PiUozgjwIPZEyXnNDgQM4XO1Jk/jk4P90+etJmjOh0wIL1SHAPKTCPAgj4TkbO6F1fkRglMnPWg9jesfZXfVAn/5c2/cSq1nYOcI8SDnEuH3nj/8zQTikPXebXOexrI53FHqAnvOouGi1aJa8QjxBGsc4enwCG+uFapz69d4AIPf4w0u+QyOKShodHRwczovL2Zpbm5leS5jYWxlbmRhci5ldGVybml0eXdhbGwuY29t//AIV6koijPnCuII8BDuC3cvXp0pMXfQ1g2J1Yp2CPAgAPyokyrsU27RCT5uGVLtR0u4iLvMgu3MZTPZxJVmaoYI8CCt3nmsQP/1d9yL4/RDLzY7Nmeo5WAMlQjiwVnCUNnYpwjxBGsc4ejwCGxbrQMixcQMAIPf4w0u+QyOLi1odHRwczovL2FsaWNlLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmfwEIzA79fgXQ5lFH1+3/LppAII8SAerkftMryCj5MIfacAEy/oMihChkJdvWlg0KzUs1kDRwjwIJV5jw5otIUrmE6LnSlSImTrazSboxNpmPTjQB/Fl//wCPEEaxzh6vAIn6pzMdEG8IQAg9/jDS75DI4jImh0dHBzOi8vYnRjLmNhbGVuZGFyLmNhdGFsbGF4eS5jb20=",
+    "ots_base64": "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",
     "submitted_at": "2026-12-12T05:55:54.606Z",
     "calendars": [
       "https://a.pool.opentimestamps.org",
@@ -25,6 +25,20 @@
       {
         "calendar": "https://b.pool.opentimestamps.org",
         "error": "POST https://b.pool.opentimestamps.org/digest: fetch failed"
+      }
+    ],
+    "upgraded_at": "2026-12-12T09:42:20.725Z",
+    "bitcoin": {
+      "height": 979768,
+      "merkle_root": "fa0744836fc0f937414edc68fa4a24de0b57afdd5734846c38efbb7d0f57edc9",
+      "block_hash": "00000000000000000000c694efb232ee8ec3dc11889954aee7f531dc77567b41",
+      "block_time": 1797058199
+    },
+    "attestations": [
+      {
+        "calendar": "https://alice.btc.calendar.opentimestamps.org",
+        "height": 979768,
+        "merkle_root": "fa0744836fc0f937414edc68fa4a24de0b57afdd5734846c38efbb7d0f57edc9"
       }
     ]
   }
