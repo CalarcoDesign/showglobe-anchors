@@ -1,0 +1,27 @@
+{
+  "spec": "showglobe-anchor/1",
+  "environment": "staging",
+  "log_id": "0545a68b-ecfc-4e69-8687-b4e8ea037762",
+  "day": "2026-12-14",
+  "watermark": 77,
+  "leaf_count": 77,
+  "root": "744d2aca3ee0b4fdbd153051fe3c0d8505f5fe5130805a5cc7b2de2253a44d53",
+  "computed_at": "2026-12-14T00:06:59.236000Z",
+  "public_key": "1f566b76824d67da6be5c79eabd267bfdc922593f7503f41d901f279e52d91b2",
+  "key_id": "ed25519:f0812eec2d37eda1",
+  "signature": "c0259d6aab37c27d515be460bf441d5d629877f6d12130f095bbca775903e5422f39ac0b0081c15ccf809b0064e7a8822263d7b72f8fde2e48aa0dba3897db0c",
+  "stamp_digest": "e3466c4e3cc683d78f8cc91d96ea99267d2112ae7be9eed177df6068a4046152",
+  "timestamp": {
+    "status": "pending",
+    "late": false,
+    "ots_base64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEI40ZsTjzGg9ePjMkdluqZJn0hEq576e7Rd99gaKQEYVLwEJPnlBaTtSpXWsNXj9pE+P4I//AQPyiC1w+CeWD8lCLw2IOT1wjwICjoeXzqhlkhcHHN7Ejrurj6/7u0l2ar4Vul5m7AYU4iCPEg6enrg0DIr6zofdo1ZAES5T16dDhX4jOMAtyEqHoF0qMI8CDgW/mNT5NvehAp8kDhnvLSaUUgY0LR23Q0p+Kttumn4AjxBGsfZ07wCNbwGnHYPNJJAIPf4w0u+QyOKShodHRwczovL2Zpbm5leS5jYWxlbmRhci5ldGVybml0eXdhbGwuY29t//AQR+DmC2pa3/a1R6bQ5VomPQjwIJxp8OMlCEPLljX5b2ozd12QAdPHhqYmJdACSkt5+sEdCPEEax9nUvAI1EApNPSw51sAg9/jDS75DI4jImh0dHBzOi8vYnRjLmNhbGVuZGFyLmNhdGFsbGF4eS5jb23/8AivkVliRES2qQjwEN7zL+bfNxtUkCUVLfN9nCgI8SBHM//Umg5jOwLE87JMX5w8dqwCWTsHTziHt7vhF5yHxQjxIDaLcZYyKO6JBs8jfgtOGkiunbeQDHIy0M5GeoGYl335CPEEax9nTPAIaRhPa9vjLFYAg9/jDS75DI4uLWh0dHBzOi8vYWxpY2UuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZ/AI9vV0+Zmw48EI8CCnp1eeLW8gN6fWdnPIOLwM/UX6y18t2sTaSpmcIjy6TQjwED3a1yWMuaO7hAC2GRgM2VQI8SCxVsNQOv5OoSLr9aVE/HdDEHPCBovuHbOZwjy+i6nBsAjxIGYauTDIz2OHP2aHX9KwQdYRlGhzgnRB4AYHk4WSxaOBCPEEax9nTfAICUGMQuoBfCUAg9/jDS75DI4sK2h0dHBzOi8vYm9iLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmc=",
+    "submitted_at": "2026-12-14T03:49:38.511Z",
+    "calendars": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "refused_calendars": []
+  }
+}
