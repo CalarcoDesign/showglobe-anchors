@@ -1,7 +1,7 @@
 {
   "spec": "showglobe-anchor/1",
   "environment": "staging",
-  "generated_at": "2026-12-20T21:42:56.028Z",
+  "generated_at": "2026-12-21T21:07:58.131Z",
   "days": [
     {
       "log_id": "0545a68b-ecfc-4e69-8687-b4e8ea037762",
@@ -1419,6 +1419,19 @@
       "late": false,
       "submitted_at": "2026-12-20T17:22:29.197Z",
       "path": "staging/0545a68b-ecfc-4e69-8687-b4e8ea037762/2026-12-20.json"
+    },
+    {
+      "log_id": "0545a68b-ecfc-4e69-8687-b4e8ea037762",
+      "day": "2026-12-21",
+      "watermark": 78,
+      "leaf_count": 78,
+      "root": "8446a64da9339f7121581e17a37d0d628ceed25b08842b02e9a1f99b34e526f7",
+      "key_id": "ed25519:f0812eec2d37eda1",
+      "status": "pending",
+      "height": null,
+      "late": false,
+      "submitted_at": "2026-12-21T21:07:56.599Z",
+      "path": "staging/0545a68b-ecfc-4e69-8687-b4e8ea037762/2026-12-21.json"
     }
   ]
 }

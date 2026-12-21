@@ -1,0 +1,27 @@
+{
+  "spec": "showglobe-anchor/1",
+  "environment": "staging",
+  "log_id": "0545a68b-ecfc-4e69-8687-b4e8ea037762",
+  "day": "2026-12-21",
+  "watermark": 78,
+  "leaf_count": 78,
+  "root": "8446a64da9339f7121581e17a37d0d628ceed25b08842b02e9a1f99b34e526f7",
+  "computed_at": "2026-12-21T00:07:00.863000Z",
+  "public_key": "1f566b76824d67da6be5c79eabd267bfdc922593f7503f41d901f279e52d91b2",
+  "key_id": "ed25519:f0812eec2d37eda1",
+  "signature": "5a8992a6c71926c59e545e7fd778df72c2df04a804fe3400745128b894848a9d6005342ab2a52a3b671a42789408678d9fcdc6c790ed227a92eb72b21427d603",
+  "stamp_digest": "f1503f0072bae54e5615b33052cac808162f383416731f7b117c7637b62d26b8",
+  "timestamp": {
+    "status": "pending",
+    "late": false,
+    "ots_base64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEI8VA/AHK65U5WFbMwUsrICBYvODQWcx97EXx2N7YtJrjwEG7LKMVclmsYIwbKigv0kP8I//AIPVZD37l5eP4I8BBUqHsK8W2lsKQc7Q5SI2amCPEgdr/1jKxIrf/PWoiQllsmS2nm8k0Df5Mar2r/OWCOjJcI8SCA1Hv7mXwCLgLN7150wUaLc4/9w1002rGXUJFktk6/BAjwIPXChy/JjpqH7nk4Ssb8AKO60BlLU9T5lmY9LKADcfgtCPEEaymVK/AIGUd3PqV5ZGQAg9/jDS75DI4sK2h0dHBzOi8vYm9iLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmf/8AhsOrgGsj7vDQjwEC4w8Lf5+BKyFkCn8f+yqWkI8CBYfKpcjxR3kcL/kU7Y1RXbABr5/46FzkFRz6yJa7IT8QjwIHwOqXmNWOnasQgdTL9T11dJ2stijNcA/nY3CA+uiPc0CPAgZ05WyE0I2uMLgF8iWcXIjpNXh+1pmnp1SpHgOKsgRU4I8QRrKZUq8AgHGQmyvetLPQCD3+MNLvkMji4taHR0cHM6Ly9hbGljZS5idGMuY2FsZW5kYXIub3BlbnRpbWVzdGFtcHMub3Jn//AQ2sQzePaEL+lOv0cxkY5IbAjxBGsplSzwCEnV3GlcnwlzAIPf4w0u+QyOIyJodHRwczovL2J0Yy5jYWxlbmRhci5jYXRhbGxheHkuY29t8BDniDdzgKtYMvX53120GhQDCPEguu7OYElib0dniQc/Y8/R2rgu2R/GmMM5OltMhyWNt2sI8SDv/3XzyC6Zc/nazoiLdH7wTVFz5s9q0bRVVeUBnA/XJgjxBGsplSzwCEWVMkO11oR3AIPf4w0u+QyOKShodHRwczovL2Zpbm5leS5jYWxlbmRhci5ldGVybml0eXdhbGwuY29t",
+    "submitted_at": "2026-12-21T21:07:56.599Z",
+    "calendars": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "refused_calendars": []
+  }
+}
