@@ -1,0 +1,27 @@
+{
+  "spec": "showglobe-anchor/1",
+  "environment": "staging",
+  "log_id": "0545a68b-ecfc-4e69-8687-b4e8ea037762",
+  "day": "2026-12-23",
+  "watermark": 78,
+  "leaf_count": 78,
+  "root": "8446a64da9339f7121581e17a37d0d628ceed25b08842b02e9a1f99b34e526f7",
+  "computed_at": "2026-12-23T00:07:00.918000Z",
+  "public_key": "1f566b76824d67da6be5c79eabd267bfdc922593f7503f41d901f279e52d91b2",
+  "key_id": "ed25519:f0812eec2d37eda1",
+  "signature": "ed286eea9821bf1fcd32e6b19d600e62292dea5239428475e95fb84192f6f7086d5f4ae32e835fb9739cb0a376d5b6e0f8460b628b6f1f2a70e6981b279bc00b",
+  "stamp_digest": "e5b1ce4dabe614365372085e9cf03684fa390cfad02abe9c9a9191cac49640fa",
+  "timestamp": {
+    "status": "pending",
+    "late": false,
+    "ots_base64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEI5bHOTavmFDZTcghenPA2hPo5DPrQKr6cmpGRysSWQPrwEGj3hjyN20QImzq6dUykGoMI//AIDNbcO0Zvv4QI8BADPWd/WOETB0sMqL7aSRrWCPAgUWK2eWHmWjUZ4ZD+2g7WeYgrbSXTRk/BDTMa4z8Y3wQI8SBVKx6BZMmauTpwwCTaBx5BO85Q03M8l/hLSeCAwhJtPQjwIAo5qytTNcH6kRcUndyB21UTs+bmdA+9GT1RrKzIu82QCPEEaywbRvAIfupNTB/Ft8YAg9/jDS75DI4sK2h0dHBzOi8vYm9iLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmf/8AhoYojJsOZrFAjxID8WzmDS1xCELsRiJhPjOlyFmw1GqW1F8yS/yYG/o9rZCPAQ2A5P9xdGLwKYTzKVZedoLAjwIIDruFR04ftnjL5ODX098J+FqvNElK2XtzdRZOC1oClhCPEgjMT/5A/LL/apL6PhUpdUzJEnv/T+cVgHNu9A/ATnNkAI8SCiHQvfFCGQFQ2/EiKGV7V7q8xQ9eO8Cr6KV2dfgshfLgjxBGssG0TwCDeVmKJQN0DIAIPf4w0u+QyOLi1odHRwczovL2FsaWNlLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmf/8BCE5qSYQbfHoaRqIyy0fvauCPEgEwiL44VpZVD4mdlVx0CHWcW0833JSIS6MyiDThXBJCII8CD4wxZ2ap8KqLP5EleZ3oMgtmoR42HZWroqvi3x536IqgjwIPmFGz/sBY0b7ChX438gByWhWKDdHetN+0ecv6tKwh+fCPEEaywbR/AIbrkASWN7oEYAg9/jDS75DI4jImh0dHBzOi8vYnRjLmNhbGVuZGFyLmNhdGFsbGF4eS5jb23wENRvNK5wDruzixES5AtiMPQI8SB/fULtmKmXC5pCLstiMjpLsTq3TXwjyc1gA8gdK5Q9/gjxBGssG0bwCBS0zRqa/VmNAIPf4w0u+QyOKShodHRwczovL2Zpbm5leS5jYWxlbmRhci5ldGVybml0eXdhbGwuY29t",
+    "submitted_at": "2026-12-23T19:04:39.702Z",
+    "calendars": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "refused_calendars": []
+  }
+}
