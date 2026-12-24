@@ -1,0 +1,27 @@
+{
+  "spec": "showglobe-anchor/1",
+  "environment": "staging",
+  "log_id": "0545a68b-ecfc-4e69-8687-b4e8ea037762",
+  "day": "2026-12-24",
+  "watermark": 78,
+  "leaf_count": 78,
+  "root": "8446a64da9339f7121581e17a37d0d628ceed25b08842b02e9a1f99b34e526f7",
+  "computed_at": "2026-12-24T00:07:00.958000Z",
+  "public_key": "1f566b76824d67da6be5c79eabd267bfdc922593f7503f41d901f279e52d91b2",
+  "key_id": "ed25519:f0812eec2d37eda1",
+  "signature": "16ebcce0f6cd0e4874d57633e2ad2d5d6939a9808b8dfa28fff92ef94148518f87715337d756d54f83f25d199d4afe6d8bd10825f7a66586b25b6105d859020c",
+  "stamp_digest": "1b1a050ada42022f6148e5d1297fe404b2e1673797f5ef42ed1f8e36169c8411",
+  "timestamp": {
+    "status": "pending",
+    "late": false,
+    "ots_base64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIGxoFCtpCAi9hSOXRKX/kBLLhZzeX9e9C7R+ONhachBHwEKrdkBvWz4htKPcpIe21B7QI//AINcfuX6y/syAI8SB+jTIqCoZ1W9wTSwefoCDgdsY7rwSun8vGhQo+lewAjQjwIEuRiMkSf1GmR815mjdHb1B/mX5ZGmD1aJ3b0XjMyNhXCPAQfTBdWqrsJrDruYGSDfHZHAjwICknPS9HwtglJhnDxqc/BAFll0fIVb3jJx/DymPEyMk9CPEgQe9RcfCD0vpBkAZcfWWLZhLXbNqczjrFx4OyMrWK5QsI8CDHMvaPop8zNgtbXnwutKNpPvpLO27bEPnMljSUqqAgGQjxBGstaeTwCIUmKWrSpS5yAIPf4w0u+QyOLi1odHRwczovL2FsaWNlLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmf/8BBxeUhiAxZCq1WVj1WdKTRfCPEgYZPnUvsbQVR8y7t6vAPyaZOqMhWQiUWK0XRa9xbesDII8CC2hA6hVuHQY5mn6x3h4iPkneJcgQjOrRw3L2MsMH2sfQjwIDYdgvU3w5Rha2Ue1D03rPeVSoOAZ85ox2ufwYZKWJFbCPEEay1p5/AIqyIfoaHw7ykAg9/jDS75DI4pKGh0dHBzOi8vZmlubmV5LmNhbGVuZGFyLmV0ZXJuaXR5d2FsbC5jb23/8AjS1uoMq520CgjwEFL4wvOL3r7dy3p4Rka1sZsI8CAYjak7MbyA3qEy7T8eFimEX2FqvrS9UJaBJQt81B8QNAjwIBOUuK/ONwuvHtm/UwG5V/UyVrxKhNF/pxOWloOLbgKMCPEgDyqAeORmtWcYYUKYGepMrcOc0K+zJoH5NvZQIyJ0AL0I8QRrLWnl8Ag2lryeUzh7gACD3+MNLvkMjiwraHR0cHM6Ly9ib2IuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZ/AQ2pXCB4tvlKoE9XMrl0rvwAjxICSmdr+Wf+vhlvivF2b7vr7YTOUlJk5FO5Tx7DXgD9gsCPEgVJdAuWTVHh+VI5+YSnnGGITPRTGJH0ho8wAlom76HnoI8CBDownyWUHh2CpF4aYVs3oggtrMpWdDhHGPTMYnL7TL9gjxBGstaefwCIUrumUULjloAIPf4w0u+QyOIyJodHRwczovL2J0Yy5jYWxlbmRhci5jYXRhbGxheHkuY29t",
+    "submitted_at": "2026-12-24T18:52:23.745Z",
+    "calendars": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "refused_calendars": []
+  }
+}
