@@ -1,0 +1,31 @@
+{
+  "spec": "showglobe-anchor/1",
+  "environment": "staging",
+  "log_id": "0545a68b-ecfc-4e69-8687-b4e8ea037762",
+  "day": "2026-12-25",
+  "watermark": 78,
+  "leaf_count": 78,
+  "root": "8446a64da9339f7121581e17a37d0d628ceed25b08842b02e9a1f99b34e526f7",
+  "computed_at": "2026-12-25T00:07:00.995000Z",
+  "public_key": "1f566b76824d67da6be5c79eabd267bfdc922593f7503f41d901f279e52d91b2",
+  "key_id": "ed25519:f0812eec2d37eda1",
+  "signature": "0037252e81272d42c54d867201039eb3e84425a74b8e9d537a138344c27518f280711774e32942c88568e829211a9819869cff715eb080cdb0d57db07568ab09",
+  "stamp_digest": "5afe5e07bdf24abc7f937a1ad87a9c04bcc0dd8a62b3122bb7ca818ba69e122f",
+  "timestamp": {
+    "status": "pending",
+    "late": false,
+    "ots_base64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIWv5eB73ySrx/k3oa2HqcBLzA3YpisxIrt8qBi6aeEi/wEJA9Yd8bE33qBv5t3hqMPlII//AQCBs8i8/U7OesZaQTwtdLswjxIPf/tJQ66FsXodvJJ/I0tNeQbBig/MpQjkc8vE5YE8qdCPEgtWtTHgMwT6omV25LsjEA0hFzZQdAyjZwkvRQhLIc5lcI8CBNQbfVJi4nI5jlA1Q7HRuiEU1EcX+SmLHK8twa6sry+gjxIOP3I0F9fb8l55sr7XnxicYraX0HW30NtcTOg1ePsWf5CPEEay66G/AI+PNlIDzYwmQAg9/jDS75DI4pKGh0dHBzOi8vZmlubmV5LmNhbGVuZGFyLmV0ZXJuaXR5d2FsbC5jb23/8BA4lD++1nfpPaI8ysEfnM+9CPEgQHP5iGemKQRj67X9qryksubGeSKP7ZAb8nGl5C4N5coI8SBLvhtOK679IZcVk/ZhbsUKomyz60GSR7WGsnmBYrpabAjwIDRW4d5u5wnQri5HiUXlNhFTuPgNG2tynwjW23OIvLG2CPAgs5eAtyRRAXzlgM2XW6lwg/D2w3dImy7G/CFIRRBNt6gI8QRrLroc8Ai8bxJkYeHn6ACD3+MNLvkMjiMiaHR0cHM6Ly9idGMuY2FsZW5kYXIuY2F0YWxsYXh5LmNvbfAIXSxl9XPz/HEI8CDK+diC5FPjkJ9srxpccGVg5qQMBuh6YYpVCoT0G7ckUQjxIF0zmA20updZVhk+h1Vbc2SowiNFsApx0WbbWTzd4TsACPAQdffO/xWR8xzAH88o0mHRugjxILdu9TlHTu0P8yQRCdiVksC7y26eX2pgOQ2ljmy5K/pGCPAgIjQ53cI/mIqKvZCiRYWAMKif/gtes1F/eUyq/EIaDK0I8CAVDcf10d3Q1kozkBWagcrB/nhTuZst1QjWuPjtVO9+igjxBGsuuhrwCHqdpcfRu5BNAIPf4w0u+QyOLi1odHRwczovL2FsaWNlLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmc=",
+    "submitted_at": "2026-12-25T18:46:52.718Z",
+    "calendars": [
+      "https://a.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "refused_calendars": [
+      {
+        "calendar": "https://b.pool.opentimestamps.org",
+        "error": "POST https://b.pool.opentimestamps.org/digest: fetch failed"
+      }
+    ]
+  }
+}
