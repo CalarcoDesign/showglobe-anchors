@@ -1,0 +1,31 @@
+{
+  "spec": "showglobe-anchor/1",
+  "environment": "staging",
+  "log_id": "0545a68b-ecfc-4e69-8687-b4e8ea037762",
+  "day": "2026-12-29",
+  "watermark": 78,
+  "leaf_count": 78,
+  "root": "8446a64da9339f7121581e17a37d0d628ceed25b08842b02e9a1f99b34e526f7",
+  "computed_at": "2026-12-29T00:07:01.068000Z",
+  "public_key": "1f566b76824d67da6be5c79eabd267bfdc922593f7503f41d901f279e52d91b2",
+  "key_id": "ed25519:f0812eec2d37eda1",
+  "signature": "efb319675906e352c73cae06f8d14569f55740a1e2402177ce1d113fe814d238926c843492b96d7d3edbdf06078dc5602a812058f5d1aac85ebef9b989d6a20f",
+  "stamp_digest": "9a257d1c6a57b8b33ba94818c9355ff01d57c272772e1f36f46b90de135dbc81",
+  "timestamp": {
+    "status": "pending",
+    "late": false,
+    "ots_base64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEImiV9HGpXuLM7qUgYyTVf8B1XwnJ3Lh829GuQ3hNdvIHwENXjN8nE0iPIdwv/iG03Rm8I//AQKIRQKHtRjj7EYhXgvYUdPwjwIChh71MOESIsv1pLzzDATpvu5Izsv5WJvXgniasQNvifCPAgYMXWljJwXOCVE9FXVKEi2ntJISx+4ch0G5tZy8gxNHkI8CCf6l4WD37JuMuK+UB4nqRxx2YZtLL8djeBJmU+5gtToAjxBGszE8rwCOPvWpQhKdGvAIPf4w0u+QyOKShodHRwczovL2Zpbm5leS5jYWxlbmRhci5ldGVybml0eXdhbGwuY29t//AIVKVquowKHecI8BBdv2mvLTi2k4J/2wRN5BWuCPAgUNqSRojD8Pz9YG+iLIBhVlpR6nZAs3Xy/ka73flURU0I8SDuesnkPWeNqDBfB6MPqhR1Xy4TXG8PCm45baP9PW5KBgjwIPfDD3L5FkdZFHjL+OlHApztUbZzGgL+hTRsmokGwSfOCPEEazMTyPAIejMuwV38AgcAg9/jDS75DI4uLWh0dHBzOi8vYWxpY2UuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZ/AQfpOSixCP555eKNKqGZGfsQjxIMU5znLYgxWTtddONY4e0/1b0r1geUAsyBRVtnozHvoZCPAgQrxS32nkemqYj6Hszb+qiKwvj+fxEZ0WNbJ8v+O6YRoI8QRrMxPL8Ahsya/SyN9h6ACD3+MNLvkMjiMiaHR0cHM6Ly9idGMuY2FsZW5kYXIuY2F0YWxsYXh5LmNvbQ==",
+    "submitted_at": "2026-12-29T01:58:35.566Z",
+    "calendars": [
+      "https://a.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "refused_calendars": [
+      {
+        "calendar": "https://b.pool.opentimestamps.org",
+        "error": "POST https://b.pool.opentimestamps.org/digest: fetch failed"
+      }
+    ]
+  }
+}

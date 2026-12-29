@@ -12,9 +12,9 @@
   "signature": "828c36eb596a68c0c2dbc82c3170bdab164c71dbff44a7fe14f86b7e656da81dc26e7cac307b097af29fc5c240ee2b15ece463d5b6e61f20e207f48c1672a906",
   "stamp_digest": "06d0ccfaa5d7cb6236812affd4e4f915178e605ef09800d21ae85f7607a9664c",
   "timestamp": {
-    "status": "pending",
+    "status": "confirmed",
     "late": false,
-    "ots_base64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIBtDM+qXXy2I2gSr/1OT5FReOYF7wmADSGuhfdgepZkzwEOS2BBF65nihkDdT8yoqknII//AIOMwTKEaJQcEI8BAegErxW1FWlPZYJukg4bM3CPEgb1MRj5E00p0r+PlOjXhkgakd0/F5eEIEv0p65qhmMg8I8SBm5BMlYnJmdC3+ocr8LvDYsfHZT3XEQYQcLeu+NeruTgjxBGsy5HvwCLExmUs0JeZxAIPf4w0u+QyOLi1odHRwczovL2FsaWNlLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmf/8AhZBsG7U7lujgjxIBLYLbT7wcAmxymWOv8LqjR1g7BSs37JsayQ/BHYDyy+CPAQ1IGoOXCSRnBYoup16R0PCAjxIIVRghtnMV8HM960IfyZPlZ/Lyq7e5WsAZVfhAy8guFfCPAgICSdL9HLcelC6bQDszfbDeBtwRjsxH/DzN+lKidV8N4I8QRrMuR88AheHqY/Ux0xuwCD3+MNLvkMjiwraHR0cHM6Ly9ib2IuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZ//wEJQgJrBzmgpbTDHHn3BI9pwI8QRrMuR/8AgWd+E2YQljiACD3+MNLvkMjiMiaHR0cHM6Ly9idGMuY2FsZW5kYXIuY2F0YWxsYXh5LmNvbfAQ7sADhfCI6atluxfMydkSXwjwIDjZyawOd3EtZqi7nXzim7ULcgr3FBLRQovRllyZOVxWCPAgBXOCrUPUcViuqPlpkWZue/Nh0ej00XSQOTMqeoVr19cI8QRrMuR+8AiSp8ml7snImgCD3+MNLvkMjikoaHR0cHM6Ly9maW5uZXkuY2FsZW5kYXIuZXRlcm5pdHl3YWxsLmNvbQ==",
+    "ots_base64": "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",
     "submitted_at": "2026-12-28T22:36:47.358Z",
     "calendars": [
       "https://a.pool.opentimestamps.org",
@@ -22,6 +22,25 @@
       "https://a.pool.eternitywall.com",
       "https://ots.btc.catallaxy.com"
     ],
-    "refused_calendars": []
+    "refused_calendars": [],
+    "upgraded_at": "2026-12-29T01:58:38.541Z",
+    "bitcoin": {
+      "height": 982074,
+      "merkle_root": "ffa53defcd172b2249043b326ee269cde24079756b313d54a3e68923cc621066",
+      "block_hash": "0000000000000000000094f28b5eb99f41053de82717d7d9b565b591dcac2af9",
+      "block_time": 1798498775
+    },
+    "attestations": [
+      {
+        "calendar": "https://alice.btc.calendar.opentimestamps.org",
+        "height": 982074,
+        "merkle_root": "ffa53defcd172b2249043b326ee269cde24079756b313d54a3e68923cc621066"
+      },
+      {
+        "calendar": "https://bob.btc.calendar.opentimestamps.org",
+        "height": 982077,
+        "merkle_root": "6dee4e5c1102f9238022dc96efade86a84440ff4dc8b86a96ec90ed15366b14c"
+      }
+    ]
   }
 }
