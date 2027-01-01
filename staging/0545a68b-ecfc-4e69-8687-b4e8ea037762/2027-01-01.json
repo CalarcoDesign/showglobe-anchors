@@ -1,0 +1,27 @@
+{
+  "spec": "showglobe-anchor/1",
+  "environment": "staging",
+  "log_id": "0545a68b-ecfc-4e69-8687-b4e8ea037762",
+  "day": "2027-01-01",
+  "watermark": 78,
+  "leaf_count": 78,
+  "root": "8446a64da9339f7121581e17a37d0d628ceed25b08842b02e9a1f99b34e526f7",
+  "computed_at": "2027-01-01T00:05:48.482000Z",
+  "public_key": "1f566b76824d67da6be5c79eabd267bfdc922593f7503f41d901f279e52d91b2",
+  "key_id": "ed25519:f0812eec2d37eda1",
+  "signature": "85d90e97ad145cf11b926129622584c96dcdfe1b57d14715052b4cdc5ba8f68d670d559f61d95868e7cf2f8c1bb497c1d056128fd40c91cb224c58f65c4e6704",
+  "stamp_digest": "7eb960288e1dab37886a1cd60bcd85839742c2dc65e23b7696638c614273464d",
+  "timestamp": {
+    "status": "pending",
+    "late": false,
+    "ots_base64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIfrlgKI4dqzeIahzWC82Fg5dCwtxl4jt2lmOMYUJzRk3wEEwNq96cyW+e2BzkFjrnmckI//AIJOC8Da27l4kI8CBLJOOpB5LN68UeaqyPq0yknFUxTPBSCIyM5HW5LSfnSwjwEI72INUXc7btU8w/RsepzGYI8CDb3aBxCq+zWOIetHodBMuIpzT4m5ks1sE28Rgwehyu7gjxBGs4BSvwCLj37fHKqvKOAIPf4w0u+QyOLCtodHRwczovL2JvYi5idGMuY2FsZW5kYXIub3BlbnRpbWVzdGFtcHMub3Jn//AQV98n+XPC0FLvWwF9uaTzygjxILgpoVYj/yRGib5OCxHjiIp/s3Nd5m7y4b4YZ2kXk5jcCPEg4NdIibsZh/w+TNg25384kAaPF+yoOBG5dZI+NUO4Z9II8QRrOAUs8AheOxd+rKrJiACD3+MNLvkMjikoaHR0cHM6Ly9maW5uZXkuY2FsZW5kYXIuZXRlcm5pdHl3YWxsLmNvbf/wCJcCFJjVkQh/CPAQbmo0c38A/K/4bWtkL7pxHgjwIL+zLWHblXInTGI8Q2CJ0fuR9S73v1IXkNO7WB4O/xguCPEgT7SK/IrnFnQdUdObCXk+Kn35VtCZTlycnRvLuByXanYI8QRrOAUp8Ahxh0HJiRVndwCD3+MNLvkMji4taHR0cHM6Ly9hbGljZS5idGMuY2FsZW5kYXIub3BlbnRpbWVzdGFtcHMub3Jn8BDiLax9ENCMsZjOGX27uC/sCPEgTyDK96OQZ1n0Z6PiQkAk1cDW5yhf8cAZMDDQ6gbAreUI8QRrOAUt8Ahiw7PlFRd2CgCD3+MNLvkMjiMiaHR0cHM6Ly9idGMuY2FsZW5kYXIuY2F0YWxsYXh5LmNvbQ==",
+    "submitted_at": "2027-01-01T19:57:33.099Z",
+    "calendars": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "refused_calendars": []
+  }
+}
